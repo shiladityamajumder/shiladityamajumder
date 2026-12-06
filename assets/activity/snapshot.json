@@ -1,6 +1,6 @@
 {
   "username": "shiladityamajumder",
-  "captured_at": "2026-12-06T07:32:41+00:00",
+  "captured_at": "2026-12-06T17:09:20+00:00",
   "source": "https://api.github.com/users/shiladityamajumder/repos",
   "repositories": [
     {
@@ -169,7 +169,7 @@
       "language": "Python",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-06T00:04:32Z"
+      "pushed_at": "2026-12-06T07:32:42Z"
     },
     {
       "name": "shiladityamajumder.github.io",
