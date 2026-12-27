@@ -1,6 +1,6 @@
 {
   "username": "shiladityamajumder",
-  "captured_at": "2026-12-27T07:14:58+00:00",
+  "captured_at": "2026-12-27T14:37:37+00:00",
   "source": "https://api.github.com/users/shiladityamajumder/repos",
   "repositories": [
     {
@@ -169,15 +169,15 @@
       "language": "Python",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-27T00:48:57Z"
+      "pushed_at": "2026-12-27T07:14:59Z"
     },
     {
       "name": "shiladityamajumder.github.io",
       "url": "https://github.com/shiladityamajumder/shiladityamajumder.github.io",
-      "language": "CSS",
+      "language": "HTML",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-10-07T11:38:39Z"
+      "pushed_at": "2026-12-27T11:06:42Z"
     },
     {
       "name": "url_shortner",
