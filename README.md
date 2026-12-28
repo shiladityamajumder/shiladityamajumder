@@ -182,7 +182,7 @@ Practical backend engineering: design choices, operational trade-offs, and the f
 
 <!-- activity-links:start -->
 
-[shiladityamajumder.github.io](https://github.com/shiladityamajumder/shiladityamajumder.github.io) · [pharmville-docs](https://github.com/shiladityamajumder/pharmville-docs) · [fastapi-production-boilerplate](https://github.com/shiladityamajumder/fastapi-production-boilerplate)
+[django-rest-api-auth-crud](https://github.com/shiladityamajumder/django-rest-api-auth-crud) · [visscan](https://github.com/shiladityamajumder/visscan) · [shiladityamajumder.github.io](https://github.com/shiladityamajumder/shiladityamajumder.github.io)
 
 <!-- activity-links:end -->
 
