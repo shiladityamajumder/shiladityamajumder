@@ -182,7 +182,7 @@ Practical backend engineering: design choices, operational trade-offs, and the f
 
 <!-- activity-links:start -->
 
-[django-rest-api-auth-crud](https://github.com/shiladityamajumder/django-rest-api-auth-crud) · [visscan](https://github.com/shiladityamajumder/visscan) · [shiladityamajumder.github.io](https://github.com/shiladityamajumder/shiladityamajumder.github.io)
+[ai-interview-fastapi](https://github.com/shiladityamajumder/ai-interview-fastapi) · [django-rest-api-auth-crud](https://github.com/shiladityamajumder/django-rest-api-auth-crud) · [visscan](https://github.com/shiladityamajumder/visscan)
 
 <!-- activity-links:end -->
 

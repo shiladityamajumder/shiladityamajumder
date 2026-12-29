@@ -1,6 +1,6 @@
 {
   "username": "shiladityamajumder",
-  "captured_at": "2026-12-29T01:53:54+00:00",
+  "captured_at": "2026-12-29T09:35:57+00:00",
   "source": "https://api.github.com/users/shiladityamajumder/repos",
   "repositories": [
     {
@@ -9,7 +9,7 @@
       "language": "Python",
       "fork": false,
       "archived": false,
-      "pushed_at": "2025-08-29T12:09:56Z"
+      "pushed_at": "2026-12-29T03:59:24Z"
     },
     {
       "name": "bloom-boutique",
@@ -161,7 +161,7 @@
       "language": "Python",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-28T17:48:54Z"
+      "pushed_at": "2026-12-29T01:53:55Z"
     },
     {
       "name": "shiladityamajumder.github.io",
