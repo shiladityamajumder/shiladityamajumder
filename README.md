@@ -182,7 +182,7 @@ Practical backend engineering: design choices, operational trade-offs, and the f
 
 <!-- activity-links:start -->
 
-[ai-interview-fastapi](https://github.com/shiladityamajumder/ai-interview-fastapi) · [django-rest-api-auth-crud](https://github.com/shiladityamajumder/django-rest-api-auth-crud) · [visscan](https://github.com/shiladityamajumder/visscan)
+[codonpath](https://github.com/shiladityamajumder/codonpath) · [modular-backend-platform](https://github.com/shiladityamajumder/modular-backend-platform) · [fastapi-production-boilerplate](https://github.com/shiladityamajumder/fastapi-production-boilerplate)
 
 <!-- activity-links:end -->
 
